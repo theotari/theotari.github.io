@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mentions légales — minougame</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  details.addr { margin: 4px 0 0; }
+  details.addr summary { cursor: pointer; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<header class="nightbar">
+  <a class="brand-link" href="./"><svg class="logo-mark" viewBox="240 265 520 470" aria-hidden="true"><path class="lm" d="M250 275 L359 275 L500 506 L642 275 L750 275 L750 725 L649 725 L649 429 L524 629 L476 629 L351 429 L351 630 C333 624 311 628 293 638 L258 600 C255 597 252 597 250 599 Z"/><path class="lm" d="M250 725 L250 620 C250 612 252 609 255 611 L293 652 C314 644 336 642 357 646 L389 614 C394 610 397 613 398 621 L398 725 Z"/><circle class="le" cx="296" cy="686" r="16.5"/><circle class="lh" cx="292" cy="682" r="5"/><circle class="le" cx="355" cy="686" r="16.5"/><circle class="lh" cx="351" cy="682" r="5"/></svg><span>minougame</span></a>
+  <nav aria-label="Menu">
+    <a href="./#jeux">Jeux</a><a href="cause/">La cause</a><a href="contact/">Contact</a>
+  </nav>
+</header>
+<main>
+<section lang="fr">
+<h1>Mentions légales</h1>
+<p class="muted">Dernière mise à jour : 30 novembre 2026</p>
+
+<h2>Éditeur du site et des jeux</h2>
+<p><strong>Théo CUOC</strong>, entrepreneur individuel (EI), qui publie ses jeux sous le nom <strong>minougame</strong>.<br>
+SIREN : 133 547 232 · immatriculé au Registre national des entreprises (RNE) le 30 novembre 2026<br>
+Code APE : 62.01Z (programmation informatique)<br>
+E-mail : <a href="mailto:minougame.dev@gmail.com">minougame.dev@gmail.com</a></p>
+<details class="addr" id="addr">
+  <summary>Adresse de l’établissement</summary>
+  <p data-a="ODcgYmQgVGVsbMOobmUsIDEzMDA3IE1hcnNlaWxsZSwgRnJhbmNl"></p>
+  <noscript><p>Adresse communiquée sur simple demande par e-mail.</p></noscript>
+</details>
+
+<h2>Directeur de la publication</h2>
+<p>Théo CUOC.</p>
+
+<h2>Hébergeur</h2>
+<p>GitHub, Inc. (GitHub Pages)<br>
+88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>
+Téléphone : +1 877 448 4820 · <a href="https://github.com">github.com</a></p>
+
+<h2>Propriété intellectuelle</h2>
+<p>Les jeux, textes, illustrations, logos et le nom minougame appartiennent à leur éditeur, sauf mention contraire. Les polices et icônes utilisées restent la propriété de leurs auteurs et sont employées selon leurs licences (Fredoka et Nunito : SIL OFL 1.1 ; icônes Lucide : ISC). Toute reproduction sans autorisation est interdite.</p>
+
+<h2>Données personnelles</h2>
+<p>Ce site ne dépose aucun cookie et n’utilise aucun outil de statistiques ; il retient seulement, dans ton navigateur, la langue que tu as choisie. Pour les jeux, consulte la <a href="privacy.html">politique de confidentialité de Snek</a>.</p>
+</section>
+</main>
+<footer>© 2026 minougame · <a href="./">Accueil</a></footer>
+<script>
+(function () {
+  var d = document.getElementById('addr');
+  var p = d.querySelector('[data-a]');
+  d.addEventListener('toggle', function () {
+    if (!d.open || p.textContent) return;
+    var b = atob(p.getAttribute('data-a')), u = new Uint8Array(b.length);
+    for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+    p.textContent = new TextDecoder().decode(u);
+  });
+})();
+</script>
+</body>
+</html>

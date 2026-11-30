@@ -539,3 +539,6 @@ html.motion .jumper.on { opacity: 1; }
 .lost .wrap { width: 100%; }
 .lost .lost-cat { position: static; display: block; width: 220px; height: 130px; margin: 0 auto 6px; }
 .lost .actions { justify-content: center; margin-top: 26px; }
+
+/* Lien discret vers les mentions légales */
+footer a.ml { font-size: 12px; opacity: .45; }

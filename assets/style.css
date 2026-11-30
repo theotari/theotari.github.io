@@ -76,3 +76,6 @@ hr.sep { border: 0; border-top: 2px dashed var(--line); margin: 48px 0 8px; }
 .nightbar nav a { color: rgba(255, 255, 255, .85); text-decoration: none; font-weight: 700; padding: 10px 10px; border-radius: 12px; min-height: 44px; display: inline-flex; align-items: center; }
 .nightbar nav a:hover { color: #fff; background: rgba(255, 255, 255, .12); }
 @media (max-width: 480px) { .brand-link span { display: none; } .nightbar nav a { padding: 10px 7px; font-size: 15px; } }
+
+/* Lien discret vers les mentions légales */
+footer a.ml { font-size: 12px; opacity: .45; }
